@@ -1,0 +1,27 @@
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+*~
+
+# --- IDEs e Editores ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs e Temporários ---
+*.log
+*.tmp
+*.temp
+/out/
+/dist/
+
+# --- Shell Script Especificidades ---
+# Se criar ficheiros de ambiente ou chaves, não os envie
+.env
+*.secret
+*.pem
+*.key
+
+# Backup de scripts editados por ferramentas automáticas
+*.bak
